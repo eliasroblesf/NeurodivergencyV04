@@ -1,0 +1,8 @@
+{
+  "name": "SophiraHub Neuroprofile Assistant v04",
+  "description": "Asistente Analítico Clínico Interactivo de SophiraHub para el tamizaje preliminar y mapeo neurodivergente de rasgos cognitivos y sensoriales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
